@@ -1,0 +1,29 @@
+1. Some zones consume much more electricity than other zones, which shows that these areas are energy hotspots and need better energy control.
+
+2. Commercial users such as offices, shops, and businesses use more electricity compared to residential and industrial users.
+
+3. Electricity usage is higher on weekdays than weekends because offices, schools, and businesses operate on working days.
+
+4. Certain meters show frequent power cuts, which means electricity supply is not stable in those locations.
+
+5. Zones with both high electricity usage and more power cuts indicate heavy load on the power distribution system.
+
+6. Faulty meters are present in the data, which can lead to incorrect electricity bills and should be repaired or replaced.
+
+7. Electricity cost is different across zones because each zone has different energy consumption and tariff rates.
+
+8. Some zones show steady energy usage over time, while other zones show fluctuations, which may be due to seasonal demand or usage patterns.
+
+9. Higher peak usage values suggest that electricity demand increases during certain hours of the day, mainly during working hours.
+
+10. Areas with lower outage minutes indicate better power reliability compared to zones with higher outage minutes.
+
+11. Residential areas generally show moderate electricity usage, mainly during morning and evening hours.
+
+12. Industrial consumers show high energy usage in fewer locations, which indicates concentrated power demand.
+
+13. Zones with lower energy consumption can be considered more energy efficient compared to high-consumption zones.
+
+14. Reducing outages in high-consumption zones can help improve overall energy efficiency and reduce costs.
+
+15. Regular monitoring of meters can help identify problems early and improve power supply quality.
